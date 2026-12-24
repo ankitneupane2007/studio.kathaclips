@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katha Clips — Creative Studio | Cinematic Visual Storytelling</title>
+    <meta
+      name="description"
+      content="Katha Clips is an independent creative studio specializing in cinematic promotional videos, motion design, and AI-assisted visual storytelling for brands."
+    />
+    <meta name="theme-color" content="#111319" />
+    <meta property="og:title" content="Katha Clips — Creative Visuals. Meaningful Stories." />
+    <meta
+      property="og:description"
+      content="We transform brands, products, and ideas into compelling visual experiences through creative direction, motion design, and AI-assisted production."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Katha Clips — Creative Studio" />
+    <meta
+      name="twitter:description"
+      content="Cinematic promotional videos, motion design, and AI-assisted visual storytelling for brands."
+    />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preload" href="fonts/Runethia.otf" as="font" type="font/opentype" crossorigin />
+    <link rel="stylesheet" href="styles/fonts.css" />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/sections.css" />
+    <script>
+      if (localStorage.getItem("katha-theme") === "light") {
+        document.documentElement.classList.remove("dark");
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", "#F7F6F2");
+      } else {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+  </head>
+  <body>
+    <div class="kc-app">
+      <!-- Navbar -->
+      <header class="kc-navbar" id="kc-navbar">
+        <div class="kc-container kc-navbar__inner">
+          <a
+            href="#top"
+            class="kc-navbar__brand"
+            aria-label="Katha Clips — Return to top"
+          >
+            <img
+              src="katha-mark.png"
+              alt=""
+              width="36"
+              height="36"
+              class="kc-navbar__logo kc-mark-adaptive"
+            />
+            <span class="kc-navbar__wordmark">Katha Clips</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="kc-navbar__links">
+            <a href="#about" class="kc-navbar__link">About</a>
+            <a href="#services" class="kc-navbar__link">Services</a>
+            <a href="#work" class="kc-navbar__link">Work</a>
+            <a href="#collaborate" class="kc-navbar__link">Collaborate</a>
+          </nav>
+
+          <div class="kc-navbar__actions">
+            <button
+              type="button"
+              id="kc-theme-toggle"
+              aria-label="Switch to light mode"
+              aria-pressed="true"
+              title="Switch to light mode"
+              class="kc-theme-btn"
+            >
+              <svg id="kc-theme-icon" class="kc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path>
+                <path d="M12 20v2"></path>
+                <path d="m4.93 4.93 1.41 1.41"></path>
+                <path d="m17.66 17.66 1.41 1.41"></path>
+                <path d="M2 12h2"></path>
+                <path d="M20 12h2"></path>
+                <path d="m6.34 17.66-1.41 1.41"></path>
+                <path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+            </button>
+
+            <a href="#collaborate" class="kc-nav-cta">Start a Project</a>
+
+            <button
+              type="button"
+              id="kc-mobile-toggle"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+              aria-label="Open navigation menu"
+              class="kc-mobile-toggle"
+            >
+              <svg id="kc-mobile-icon" class="kc-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" x2="20" y1="12" y2="12"></line>
+                <line x1="4" x2="20" y1="6" y2="6"></line>
+                <line x1="4" x2="20" y1="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="mobile-nav" class="kc-mobile-drawer" hidden>
+          <nav aria-label="Mobile navigation" class="kc-mobile-drawer__nav">
+            <a href="#about" class="kc-mobile-drawer__link">About</a>
+            <a href="#services" class="kc-mobile-drawer__link">Services</a>
+            <a href="#work" class="kc-mobile-drawer__link">Work</a>
+            <a href="#collaborate" class="kc-mobile-drawer__link">Collaborate</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section id="top" aria-label="Hero" class="kc-hero">
+          <div id="kc-plasma-container" class="kc-plasma kc-plasma--hero">
+            <canvas id="kc-plasma-canvas" aria-hidden="true" class="kc-plasma__canvas"></canvas>
+            <div aria-hidden="true" class="kc-hero__scrim"></div>
+            <div aria-hidden="true" class="kc-hero__bottom-fade"></div>
+
+            <div class="kc-hero__nav-spacer"></div>
+
+            <div class="kc-hero__stage">
+              <div class="kc-hero-enter kc-hero__particle-box">
+                <div
+                  id="kc-particle-wrap"
+                  role="img"
+                  aria-label="Katha Clips"
+                  class="kc-particle-wrap"
+                >
+                  <canvas id="kc-particle-canvas" class="kc-particle-canvas"></canvas>
+                  <span class="sr-only">Katha Clips</span>
+                </div>
+              </div>
+
+              <h1 class="kc-hero-enter kc-hero-delay-1 kc-hero__title">
+                Creative visuals.
+                <span class="kc-hero__title-accent"> Meaningful stories.</span>
+              </h1>
+
+              <p class="kc-hero-enter kc-hero-delay-2 kc-hero__lead">
+                We transform brands, products, and ideas into compelling visual experiences.
+              </p>
+
+              <div class="kc-hero-enter kc-hero-delay-3 kc-hero__actions">
+                <a href="#work" class="kc-btn-primary kc-hero__cta-primary">
+                  <span>Explore Our Work</span>
+                  <svg class="kc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m7 7 10 10"></path>
+                    <path d="M17 7v10H7"></path>
+                  </svg>
+                </a>
+
+                <a
+                  href="#collaborate"
+                  id="kc-hero-collaborate-btn"
+                  class="kc-hero__cta-secondary"
+                >
+                  Let's Collaborate
+                </a>
+              </div>
+            </div>
+
+            <div class="kc-container kc-hero__footer">
+              <span class="kc-hero__kicker">Independent Creative Studio</span>
+              <a href="#about" class="kc-hero__scroll">
+                <span>Scroll</span>
+                <span class="kc-hero__scroll-line"></span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" aria-labelledby="about-heading" class="kc-band kc-band--bg">
+          <div data-visible="false" class="kc-reveal kc-container">
+            <div class="kc-about__grid">
+              <div class="kc-about__left">
+                <div>
+                  <p class="kc-eyebrow">01 / Studio Philosophy</p>
+                  <h2 id="about-heading" class="kc-section-heading kc-section-heading--about">
+                    Where story dictates every
+                    <span class="kc-display kc-about__display">frame.</span>
+                  </h2>
+                </div>
+
+                <div class="kc-about__mark-row">
+                  <div class="kc-about__mark-box">
+                    <img
+                      src="katha-mark.png"
+                      alt="Katha Clips sculptural K monogram"
+                      width="68"
+                      height="68"
+                      class="kc-about__mark-img kc-mark-adaptive"
+                    />
+                  </div>
+                  <p class="kc-about__mark-note">
+                    <span class="kc-about__mark-strong">Katha</span> means story. We treat
+                    promotional filmmaking and motion design not as noise for a feed, but as deliberate
+                    visual cinema built around a brand's truth.
+                  </p>
+                </div>
+              </div>
+
+              <div class="kc-about__right">
+                <div class="kc-about__manifesto">
+                  <p>
+                    Katha Clips is an independent creative studio dedicated to cinematic promotional
+                    videos, motion design, and AI-assisted visual storytelling.
+                  </p>
+                  <p class="kc-about__manifesto-sub">
+                    Technology has made it easier than ever to generate images, yet harder than ever to
+                    hold attention. We pair emerging production tools with disciplined creative
+                    direction—shaping pacing, light, typography, and sound into visual work that feels
+                    intentional, human, and unmistakable.
+                  </p>
+                </div>
+
+                <div class="kc-about__ledger">
+                  <div class="kc-about__ledger-label">Core Disciplines</div>
+                  <ul class="kc-about__pillars" id="kc-about-pillars"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" aria-labelledby="services-heading" class="kc-band kc-band--alt">
+          <div data-visible="false" class="kc-reveal kc-container">
+            <div class="kc-services__head">
+              <div>
+                <p class="kc-eyebrow">02 / Services</p>
+                <h2 id="services-heading" class="kc-section-heading">
+                  Crafted for brands in
+                  <span class="kc-display kc-services__display">motion.</span>
+                </h2>
+              </div>
+
+              <p class="kc-services__intro">
+                Every engagement is structured around visual clarity—from initial creative treatment to
+                final color-balanced, sound-aligned deliverables.
+              </p>
+            </div>
+
+            <div class="kc-services__list" id="kc-services-list"></div>
+          </div>
+        </section>
+
+        <!-- Selected Work -->
+        <section id="work" aria-labelledby="work-heading" class="kc-band kc-band--bg">
+          <div data-visible="false" class="kc-reveal kc-container">
+            <div class="kc-work__head">
+              <div>
+                <p class="kc-eyebrow">03 / Selected Work</p>
+                <h2 id="work-heading" class="kc-section-heading">
+                  Films crafted by
+                  <span class="kc-display kc-services__display">Katha Clips.</span>
+                </h2>
+              </div>
+
+              <p class="kc-work__intro">
+                Selected vertical brand films, kinetic motion pieces, and product studies produced by
+                our studio. Hover to preview or open any reel to watch with sound.
+              </p>
+            </div>
+
+            <div id="kc-featured-work"></div>
+            <div class="kc-work__supporting-grid" id="kc-supporting-work"></div>
+          </div>
+
+          <!-- Screening Modal -->
+          <div
+            id="kc-video-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-project-title"
+            class="kc-modal-backdrop"
+            hidden
+          >
+            <div class="kc-modal-dialog" id="kc-modal-dialog">
+              <div class="kc-modal-header">
+                <span class="kc-modal-header__label" id="kc-modal-header-label"></span>
+                <button
+                  type="button"
+                  id="kc-modal-close"
+                  aria-label="Close project preview"
+                  class="kc-modal-close"
+                >
+                  <svg class="kc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 6 6 18"></path>
+                    <path d="m6 6 12 12"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="kc-modal-body">
+                <div class="kc-modal-media">
+                  <video
+                    id="kc-modal-video"
+                    controls
+                    playsinline
+                    class="kc-modal-video"
+                  ></video>
+                </div>
+
+                <div class="kc-modal-info">
+                  <div>
+                    <p class="kc-modal-meta" id="kc-modal-meta"></p>
+                    <h3 id="modal-project-title" class="kc-modal-title"></h3>
+                    <p class="kc-modal-summary" id="kc-modal-summary"></p>
+
+                    <div class="kc-modal-treatment">
+                      <p class="kc-treatment-label">Visual Treatment Direction</p>
+                      <p class="kc-modal-treatment__copy" id="kc-modal-treatment"></p>
+                    </div>
+                  </div>
+
+                  <div class="kc-modal-footer">
+                    <span class="kc-modal-credit">Produced by Katha Clips</span>
+                    <a
+                      href="#collaborate"
+                      id="kc-modal-commission"
+                      class="kc-btn-primary kc-modal-commission"
+                    >
+                      <span>Commission Similar Work</span>
+                      <svg class="kc-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 7h10v10"></path>
+                        <path d="M7 17 17 7"></path>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Collaborate -->
+        <section id="collaborate" aria-labelledby="collaborate-heading" class="kc-band kc-band--alt">
+          <div data-visible="false" class="kc-reveal kc-collaborate__wrap" id="kc-collaborate-root"></div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="kc-footer">
+        <div class="kc-container">
+          <div class="kc-footer__top">
+            <div class="kc-footer__brand-col">
+              <a
+                href="#top"
+                class="kc-footer__logo-link"
+                aria-label="Katha Clips — Back to top"
+              >
+                <img
+                  src="katha-mark.png"
+                  alt=""
+                  width="28"
+                  height="28"
+                  class="kc-footer__logo-img kc-mark-adaptive"
+                />
+                <span class="kc-footer__wordmark">Katha Clips</span>
+              </a>
+
+              <p class="kc-footer__statement">
+                An independent creative studio shaping cinematic promotional films, motion design, and AI-assisted visual narratives for discerning brands.
+              </p>
+            </div>
+
+            <div class="kc-footer__nav-col">
+              <p class="kc-footer__col-label">Navigation</p>
+              <ul class="kc-footer__nav-list">
+                <li><a href="#about" class="kc-footer__nav-link">About</a></li>
+                <li><a href="#services" class="kc-footer__nav-link">Services</a></li>
+                <li><a href="#work" class="kc-footer__nav-link">Work</a></li>
+                <li><a href="#collaborate" class="kc-footer__nav-link">Collaborate</a></li>
+              </ul>
+            </div>
+
+            <div class="kc-footer__connect-col">
+              <p class="kc-footer__col-label">Connect</p>
+              <div class="kc-footer__connect-list">
+                <div>
+                  <p class="kc-footer__connect-kicker">Instagram</p>
+                  <a
+                    href="https://instagram.com/studio.kathaclips"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="kc-footer__social-link"
+                  >
+                    <span>@studio.kathaclips</span>
+                    <svg class="kc-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10"></path>
+                      <path d="M7 17 17 7"></path>
+                    </svg>
+                  </a>
+                </div>
+
+                <div>
+                  <p class="kc-footer__connect-kicker">Email</p>
+                  <a href="mailto:studio.kathaclips@gmail.com" class="kc-footer__email-link">
+                    studio.kathaclips@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="kc-footer__bottom">
+            <p id="kc-copyright">© 2026 Katha Clips. All rights reserved.</p>
+            <p class="kc-footer__tagline">Creative visuals. Meaningful stories.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/plasma.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

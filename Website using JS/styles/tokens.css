@@ -1,0 +1,71 @@
+:root {
+  --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Runtheia", "Runethia", Georgia, serif;
+
+  /* Light Mode Default — Off-White Archival Ground + Editorial Cyan-Blue */
+  --kc-bg: #f7f6f2;
+  --kc-bg-alt: #eff1f2;
+  --kc-surface: #ffffff;
+  --kc-surface-muted: #f1f3f4;
+  --kc-surface-active: #e6f4f8;
+  --kc-ink: #0f1720;
+  --kc-ink-secondary: #394857;
+  --kc-ink-muted: #566676;
+  --kc-ink-dim: #738291;
+  --kc-accent: #0891b2;
+  --kc-accent-hover: #0e7490;
+  --kc-accent-soft: rgba(8, 145, 178, 0.1);
+  --kc-btn-bg: #0f1720;
+  --kc-btn-text: #f7f6f2;
+  --kc-btn-hover-bg: #0891b2;
+  --kc-btn-hover-text: #ffffff;
+  --kc-border: rgba(15, 23, 32, 0.11);
+  --kc-border-strong: rgba(15, 23, 32, 0.24);
+  --kc-nav-scrolled: rgba(247, 246, 242, 0.88);
+  --kc-hero-scrim: radial-gradient(
+    circle at 50% 46%,
+    rgba(247, 246, 242, 0.12) 0%,
+    rgba(247, 246, 242, 0.56) 78%,
+    rgba(247, 246, 242, 0.9) 100%
+  );
+  --kc-alert-bg: #eef7fa;
+  --kc-alert-border: rgba(8, 145, 178, 0.35);
+  --kc-alert-text: #0f4c5c;
+  --kc-error-text: #b9382c;
+  --kc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+}
+
+.dark {
+  /* Dark Mode Default — Deep Charcoal-Slate Studio Ground + Warm Champagne */
+  --kc-bg: #111319;
+  --kc-bg-alt: #161922;
+  --kc-surface: #1a1e28;
+  --kc-surface-muted: #141720;
+  --kc-surface-active: #212736;
+  --kc-ink: #f2efe9;
+  --kc-ink-secondary: #ccc7bd;
+  --kc-ink-muted: #9ea4b0;
+  --kc-ink-dim: #737987;
+  --kc-accent: #d8c3a2;
+  --kc-accent-hover: #e5d4b9;
+  --kc-accent-soft: rgba(216, 195, 162, 0.12);
+  --kc-btn-bg: #f2efe9;
+  --kc-btn-text: #111319;
+  --kc-btn-hover-bg: #d8c3a2;
+  --kc-btn-hover-text: #111319;
+  --kc-border: rgba(242, 239, 233, 0.12);
+  --kc-border-strong: rgba(242, 239, 233, 0.25);
+  --kc-nav-scrolled: rgba(17, 19, 25, 0.88);
+  --kc-hero-scrim: radial-gradient(
+    circle at 50% 46%,
+    rgba(17, 19, 25, 0.18) 0%,
+    rgba(17, 19, 25, 0.62) 78%,
+    rgba(17, 19, 25, 0.9) 100%
+  );
+  --kc-alert-bg: #1e2129;
+  --kc-alert-border: rgba(216, 195, 162, 0.35);
+  --kc-alert-text: #e3ceb0;
+  --kc-error-text: #e8a492;
+  color-scheme: dark;
+}
